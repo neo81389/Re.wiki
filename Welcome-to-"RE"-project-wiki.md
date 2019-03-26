@@ -36,7 +36,7 @@ Input.class에서는 String값으로 저장된 input값을 voiceinput으로 다�
 
 시간과 관련된 질문일 경우if문은 Time.class를 부를 것입니다.
 
-이러한 클래스는 Time을 포함하여 Weather, Search, introducing등의 클래스등이 있습니다(더 추가될 것입니다 [readme](https://github.com/neo81389/Re/blob/master/README.md/)의 "roadmap"을 참조하세요)
+이러한 클래스는 Time을 포함하여 Weather, Search, introducing등의 클래스등이 있습니다(더 추가될 것입니다 [readme](https://github.com/neo81389/Re/blob/master/README.md/)의 "Feature"을 참조하세요)
 
 각 클래스에서 실행해진 값은 실행되고 프로그램이 반환할 대답은 "resultoutput'변수에 저장됩니다.
 
