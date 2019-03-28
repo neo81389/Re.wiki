@@ -1,4 +1,4 @@
-Welcome to the Re wiki!
+# content
 
 - [Welcome to "Re" wiki!](https://neo81389.github.io/Re/)
 
